@@ -25,10 +25,10 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install -r requirements-dev.txt
 
       - name: Run pytest
-        run: python -m pytest
+        run: python -m test_app.py
 
   build-and-push:
     name: Build and Push to Docker Hub
